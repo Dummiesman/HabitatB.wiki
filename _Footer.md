@@ -1,1 +1,1 @@
-[Download Habitatb](https://github.com/Dummiesman/HabitatB/archive/master.zip)
+[Download HabitatB](https://github.com/Dummiesman/HabitatB/archive/master.zip)
