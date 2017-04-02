@@ -1,1 +1,2 @@
-Welcome to the HabitatB wiki!
+Welcome to the HabitatB documentation.  
+This documentation focuses on the usage of this add-on. For producing content for the game, see [learn.re-volt.io](http://learn.re-volt.io)
