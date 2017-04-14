@@ -1,7 +1,7 @@
 **Welcome to the HabitatB documentation**.  
 
 This documentation focuses on the usage of this add-on. For producing content for the game, see [learn.re-volt.io](http://learn.re-volt.io).
-* [Installation](installation)
-* [Importing Re-Volt Files](Importing Re Volt Files)
-* [Objects and Formats](objects)
-    * [PRM (Meshes)](prm)
+* [Installation](Installation)
+* [Importing Re-Volt Files](Importing-Re-Volt-Files)
+* [Objects and Formats](Objects-and-Formats)
+    * [PRM (Meshes)](PRM)
