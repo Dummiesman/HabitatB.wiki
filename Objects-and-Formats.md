@@ -5,7 +5,7 @@ After importing a file with HabitatB, its **Re-Volt Object Type** will automatic
 + Instance (.fin)
 + World (.w)
 + Collision (.ncp)
-+ Hull (.hul)
++ Hull (.hul)  
 (so far, only types with hyperlinks are supported.)
 
 ### Setting the Object Type
