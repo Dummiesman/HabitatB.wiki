@@ -1,0 +1,11 @@
+## Object Types
+After importing a file with HabitatB, its **Re-Volt Object Type** will automatically be automatically set to one of the following:
++ [Mesh (.prm)](PRM)
++ Object (.fob)
++ Instance (.fin)
++ World (.w)
++ Collision (.ncp)
++ Hull (.hul)
+(so far, only types with hyperlinks are supported.)
+
+To set the object type of a selected object, open the **Object** tab (orange cube icon) of the Properties panel (usually located on the right) and look out for **Re-Volt Object Properties**. You will be able to select the object type from a drop-down menu.
