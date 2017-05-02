@@ -1,5 +1,5 @@
 **Content**
-* [Home](/)
+* [Home](https://github.com/Dummiesman/HabitatB/wiki)
 * [Installation](Installation)
 * [Importing Re-Volt Files](Importing-Re-Volt-Files)
 * [Objects and Formats](Objects-and-Formats)
