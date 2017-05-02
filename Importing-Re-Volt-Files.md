@@ -2,3 +2,4 @@ To import a Re-Volt file, go to File -> Import and select a file type from the l
 The object(s) will now be in your View-port.  
 
 **Note:** Please report any errors that happen upon importing files.
+![import menu](http://i.imgur.com/sXCbghj.png)
