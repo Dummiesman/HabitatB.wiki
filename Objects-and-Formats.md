@@ -11,6 +11,7 @@ After importing a file with HabitatB, its **Re-Volt Object Type** will automatic
 
 ### Setting the Object Type
 To set the object type of a selected object, open the **Object** tab (orange cube icon) of the Properties panel (usually located on the right) and look out for **Re-Volt Object Properties**. You will be able to select the object type from a drop-down menu.
+
 ![](http://i.imgur.com/s5vsody.png)
 
 ### Internal Structure
