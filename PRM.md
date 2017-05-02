@@ -8,10 +8,7 @@ The user interface for editing meshes is located in the tool panel of the 3DView
 Before editing any properties, the object type has to be set. Choose either Car, Game Object or Mesh Instance. The World type has a different file type and thus different properties.
 
 ## Face Properties (Flags)
-Imported meshes have a vertex color layer called `flags`. Do not edit this by hand using Blender's vertex paint tools.  
-If no such layer is present, press the button in the Re-Volt panel to create one.
-
-The add-on then provides a panel for setting flags onto faces.
+The add-on then provides a panel for setting properties of faces.
 
 ### Double Sided
 Set this property to make this polygon visible from both sides.
