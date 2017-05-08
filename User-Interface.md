@@ -3,6 +3,7 @@ The user interface for the add-on is located in the tool panel of the 3DView (to
 The following panels can be found in the Re-Volt category:
 * [Re-Volt Tools Panel](#re-volt-tools-panel)
 * [Re-Volt Face Properties](#re-volt-face-properties)
+* [HabitatB Vertex Colors](#habitatb-vertex-colors)
 
 ## Re-Volt Tools Panel
 This panel allows you to interact with the object properties of objects.
