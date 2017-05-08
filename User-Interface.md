@@ -1,5 +1,9 @@
 The user interface for the add-on is located in the tool panel of the 3DView (toggle it by pressing T). The Re-Volt category can be found at the bottom.
 
+The following panels can be found in the Re-Volt category:
+* [Re-Volt Tools Panel](#re-volt-tools-panel)
+* [Re-Volt Face Properties](#re-volt-face-properties)
+
 ## Re-Volt Tools Panel
 This panel allows you to interact with the object properties of objects.
 ### With no objects in the scene
@@ -22,5 +26,6 @@ The selected object needs to be of the Mesh, World, Object or Instance type to b
 
 You will find a list of checkboxes, numbers, descriptions and ` sel ` buttons.  
 By enabling a **checkbox**, the property will be set for all selected faces. Disabling it will clear the property from all selected faces.  
-The **number** next to the checkbox indicates
+The **number** next to the checkbox indicates how many of the selected faces have that property.  
+The ` sel ` button selects or deselects all faces with that property. Make sure to clear your selection first.
 
