@@ -34,5 +34,5 @@ There is a **Texture** number setting that displays the number of the texture pa
 Some object types have a property called _Keep texture number from mesh_. This will only be used if this property is activated, otherwise the number will be taken from the texture name.  
 If multiple faces are selected, the text will change to `Texture (multiple)`. This means that the set number will be applied to all selected faces. Also note that it will show -1 if some faces have different numbers.
 
-## HabitatB Vertex Color
+## HabitatB Vertex Colors
 The buttons in this panel can be used for setting vertex colors to faces easily. It is not feature complete just yet.
