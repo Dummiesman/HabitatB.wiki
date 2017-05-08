@@ -1,9 +1,6 @@
 # PRM
 The PRM import/export part of HabitatB provides ways to import, edit and export meshes used for cars, instances and game models.
 
-## User Interface
-The user interface for editing meshes is located in the tool panel of the 3DView (toggle by pressing T). The Re-Volt category can be found at the bottom.
-
 ## Setting the Object Type
 Before editing any properties, the object type has to be set. Choose either Car, Game Object or Mesh Instance. The World type has a different file type and thus different properties.
 
