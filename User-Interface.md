@@ -29,3 +29,5 @@ By enabling a **checkbox**, the property will be set for all selected faces. Dis
 The **number** next to the checkbox indicates how many of the selected faces have that property.  
 The ` sel ` button selects or deselects all faces with that property. Make sure to clear your selection first.
 
+There is a **Texture** number setting that displays the number of the texture page. This value is set during import and usually not used when exporting (except for cars). Some object types have a property called _Keep texture number from mesh_. This will only be used if this property is activated, otherwise the number will be taken from the texture name.
+
