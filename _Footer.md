@@ -1,1 +1,1 @@
-[Download HabitatB](https://github.com/Dummiesman/HabitatB/archive/master.zip)
+Moved to [learn.re-volt.io/habitatb-docs](http://learn.re-volt.io/habitatb-docs)
